@@ -14,7 +14,7 @@
 [![Blog](https://img.shields.io/badge/Tistory-Blog-000000?style=for-the-badge&logo=tistory&logoColor=white)](https://elipair.tistory.com/)
 [![Instagram](https://img.shields.io/badge/Instagram-@e__m__hong-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/e_m_hong)
 
-> 전체 프로젝트, 수상·선정 11건, 프로젝트별 상세 스토리는 **[em-h20.github.io](https://em-h20.github.io)** 에 정리해 두었습니다.
+> 전체 프로젝트, 수상·선정 14건, 프로젝트별 상세 스토리는 **[em-h20.github.io](https://em-h20.github.io)** 에 정리해 두었습니다.
 
 ---
 
@@ -46,7 +46,7 @@
 | 항목 | 내용 |
 | :--- | :--- |
 | **담당 역할** | Flutter 앱 개발 · GitHub Actions/Fastlane 배포 자동화 · UX 개선 |
-| **수상** | 세종 창업 아이디어 리그 **대상** 외 3건 |
+| **수상** | 세종 창업 아이디어 리그 **대상** 외 4건 |
 | **핵심 기능** | 실시간 위치 공유 · QR 체포·초대 · 팀별 채팅 · 자동 게임 판정 |
 
 [![Google Play](https://img.shields.io/badge/Google%20Play-181717?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.elipair.copsandrobbers)
@@ -61,6 +61,7 @@
 
 | 프로젝트 | 소개 | 성과 |
 | :--- | :--- | :--- |
+| **[Big-Brother](https://em-h20.github.io/projects/big-brother)** | 여러 CCTV의 위험 상황을 찾고 VLM이 자연어로 설명하는 관제 시스템 · 4명 캡스톤 프로젝트<br><sub>React · Spring Boot · 2026.09 – 2026</sub> | 🏆 창의설계경진대회 대상 · 세종 U&I 페스티벌 캡스톤 우수상 |
 | **[Party Passport](https://em-h20.github.io/projects/party-passport)** | 파티에서 QR로 만난 사람을 스탬프로 모으고, 서로 고른 사람만 매칭되는 웹앱<br><sub>React · TypeScript · 2026.08</sub> | 🥇 Google I/O Extended: Hack the Beat 1st Place |
 | **[passQL](https://em-h20.github.io/projects/passql)** | AI가 함정 오답을 만들고, 보기 SQL을 샌드박스 DB에서 실행해 확인하는 SQLD 학습 앱 · 세컨드브레인 탑재<br><sub>Flutter · React · 2026.04 – 2026</sub> | 🏆 세종대 컴퓨터공학과 학술제 대상 · App Store 출시 · [웹 서비스](https://passql.vercel.app/) |
 | **[트립게더](https://em-h20.github.io/projects/tripgether)** | SNS 게시물을 공유하면 장소 정보를 정리하는 AI 여행 가이드<br><sub>Flutter · 2025.09 – 2025.11</sub> | 세종대 창업캠프 대상 · 롯데 청년기업가대상 본선 |
