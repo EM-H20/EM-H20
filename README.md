@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/grass-dark.svg"><img src="./assets/readme/grass-light.svg" width="100%" alt="깃허브 잔디 칸들이 홍의민이라는 글자와 폰, 브라우저, 로봇으로 바뀌는 애니메이션"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/grass-dark.svg"><img src="./assets/readme/grass-light.svg" width="100%" alt="깃허브 잔디 칸들이 대상·1위 5회와 그 외 수상·선정 9건, 경찰과도둑 사용자 1,300명 이상, 교회 홈페이지 2곳 운영 중으로 바뀌고, 이어서 앱, 웹, 서버, AI 아이콘이 되는 애니메이션"></picture>
 
 앱부터 웹, 서버까지 만드는 개발자 홍의민입니다.<br>
 세종대학교 컴퓨터공학과 · AI Advanced Microdegree · SQLD<br>
@@ -18,6 +18,7 @@
 | **담당 역할** | Flutter 앱 설계·구현 · GitHub Actions/Fastlane 배포 자동화 · UX 개선 |
 | **네이티브** | Swift로 iOS 라이브 액티비티 · Kotlin으로 Android 포그라운드 서비스 |
 | **핵심 기능** | 실시간 위치 공유 · QR 체포·초대 · 팀별 채팅 · 무전기 · 자동 게임 판정 |
+| **사용자** | 1,300명 이상 (2026.12) |
 | **수상** | 세종 창업 아이디어 리그 **대상** 외 4건 |
 
 [Google Play](https://play.google.com/store/apps/details?id=com.elipair.copsandrobbers) · [App Store](https://apps.apple.com/us/app/cops-and-robbers-real-chase/id6756843948) · [공식 사이트](https://copsandrobbers.app/) · [GitHub](https://github.com/cops-and-robbers/cops-and-robbers-FE) · **[자세히 보기](https://em-h20.github.io/projects/cops-and-robbers)**
