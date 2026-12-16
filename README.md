@@ -1,105 +1,97 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/grass-dark.svg"><img src="./assets/readme/grass-light.svg" width="100%" alt="깃허브 잔디 칸들이 홍의민이라는 글자와 폰, 브라우저, 로봇으로 바뀌는 애니메이션"></picture>
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Hong%20Eui-min&fontSize=44&fontAlignY=35)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Real+Products;Building+Better+User+Experiences)](https://git.io/typing-svg)
+앱부터 웹, 서버까지 만드는 개발자 홍의민입니다.<br>
+세종대학교 컴퓨터공학과 · AI Advanced Microdegree · SQLD<br>
+[포트폴리오](https://em-h20.github.io) · [PDF](https://em-h20.github.io/portfolio.pdf) · [메일](mailto:elipair0106@gmail.com) · [LinkedIn](https://www.linkedin.com/in/eui-min-hong) · [블로그](https://elipair.tistory.com/) · [Instagram](https://instagram.com/e_m_hong)
 
-# Hong Eui-min · Elipair
-
-**Flutter Developer · Mobile & Web App Engineer**  
-아이디어를 실제로 사용할 수 있는 모바일·웹 서비스로 만듭니다. — *고민은 짧게, 행동은 빠르게*
-
-[![Website](https://img.shields.io/badge/Website-em--h20.github.io-0F1010?style=for-the-badge&logo=googlechrome&logoColor=white)](https://em-h20.github.io)
-[![PDF](https://img.shields.io/badge/PDF-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-555555?style=for-the-badge)](https://em-h20.github.io/portfolio.pdf)  
-[![Email](https://img.shields.io/badge/Email-elipair0106@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elipair0106@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/eui-min-hong)
-[![Blog](https://img.shields.io/badge/Tistory-Blog-000000?style=for-the-badge&logo=tistory&logoColor=white)](https://elipair.tistory.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-@e__m__hong-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/e_m_hong)
-
-> 전체 프로젝트, 수상·선정 14건, 프로젝트별 상세 스토리는 **[em-h20.github.io](https://em-h20.github.io)** 에 정리해 두었습니다.
-
----
-
-<a id="spec"></a>
-
-## ![SPEC](https://img.shields.io/badge/SPEC-555555?style=for-the-badge)
-
-| 항목 | 소개 |
-| :--- | :--- |
-| **Focus** | Flutter 앱 개발 · 배포 자동화 · UI/UX 개선 |
-| **Education** | 세종대학교 컴퓨터공학과 <br> ![AI Microdegree](https://img.shields.io/badge/Microdegree-AI%20Advanced-0052CC?style=flat-square)
-| **Certification** | ![SQLD](https://img.shields.io/badge/SQLD-4479A1?style=flat-square) |
-
----
-
-<a id="featured-project"></a>
-
-## ![FEATURED PROJECT](https://img.shields.io/badge/FEATURED%20PROJECT-555555?style=for-the-badge)
-
-### 🚔 [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers)
+### 대표 프로젝트: [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers)
 
 <a href="https://www.instagram.com/dongsim_protector">
-  <img width="796" height="149" alt="동심지키미 소식 배너" src="https://github.com/user-attachments/assets/14f3380b-7d30-4942-8864-4669358c7b0b" />
+  <img width="796" alt="동심지키미 소식 배너" src="https://github.com/user-attachments/assets/14f3380b-7d30-4942-8864-4669358c7b0b" />
 </a>
 
-**현실의 술래잡기를 연결하는 실시간 위치 기반 야외 게임 앱**  
-**2025.10 – 2026** · Flutter · Android & iOS
+**현실의 술래잡기를 연결하는 실시간 위치 기반 야외 게임 앱**<br>
+2025.10 – 2026 · Flutter · Android & iOS
 
 | 항목 | 내용 |
 | :--- | :--- |
-| **담당 역할** | Flutter 앱 개발 · GitHub Actions/Fastlane 배포 자동화 · UX 개선 |
+| **담당 역할** | Flutter 앱 설계·구현 · GitHub Actions/Fastlane 배포 자동화 · UX 개선 |
+| **네이티브** | Swift로 iOS 라이브 액티비티 · Kotlin으로 Android 포그라운드 서비스 |
+| **핵심 기능** | 실시간 위치 공유 · QR 체포·초대 · 팀별 채팅 · 무전기 · 자동 게임 판정 |
 | **수상** | 세종 창업 아이디어 리그 **대상** 외 4건 |
-| **핵심 기능** | 실시간 위치 공유 · QR 체포·초대 · 팀별 채팅 · 자동 게임 판정 |
 
-[![Google Play](https://img.shields.io/badge/Google%20Play-181717?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.elipair.copsandrobbers)
-[![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/us/app/cops-and-robbers-real-chase/id6756843948)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/cops-and-robbers/cops-and-robbers-FE) · **[자세히 보기 →](https://em-h20.github.io/projects/cops-and-robbers)**
+[Google Play](https://play.google.com/store/apps/details?id=com.elipair.copsandrobbers) · [App Store](https://apps.apple.com/us/app/cops-and-robbers-real-chase/id6756843948) · [공식 사이트](https://copsandrobbers.app/) · [GitHub](https://github.com/cops-and-robbers/cops-and-robbers-FE) · **[자세히 보기](https://em-h20.github.io/projects/cops-and-robbers)**
 
----
+### 프로젝트
 
-<a id="projects"></a>
-
-## ![PROJECTS](https://img.shields.io/badge/PROJECTS-555555?style=for-the-badge)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/readme/stack-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="./assets/readme/stack-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/stack-dark.svg">
+  <img src="./assets/readme/stack-light.svg" width="100%" alt="앱, 웹, 서버, AI 네 층이 공중으로 분해되고 각 층의 실제 화면이 재생되는 그림">
+</picture>
 
 | 프로젝트 | 소개 | 성과 |
 | :--- | :--- | :--- |
-| **[Big-Brother](https://em-h20.github.io/projects/big-brother)** | 여러 CCTV의 위험 상황을 찾고 VLM이 자연어로 설명하는 관제 시스템 · 4명 캡스톤 프로젝트<br><sub>React · Spring Boot · 2026.09 – 2026</sub> | 🏆 창의설계경진대회 대상 · 세종 U&I 페스티벌 캡스톤 우수상 |
-| **[Party Passport](https://em-h20.github.io/projects/party-passport)** | 파티에서 QR로 만난 사람을 스탬프로 모으고, 서로 고른 사람만 매칭되는 웹앱<br><sub>React · TypeScript · 2026.08</sub> | 🥇 Google I/O Extended: Hack the Beat 1st Place |
-| **[passQL](https://em-h20.github.io/projects/passql)** | AI가 함정 오답을 만들고, 보기 SQL을 샌드박스 DB에서 실행해 확인하는 SQLD 학습 앱 · 세컨드브레인 탑재<br><sub>Flutter · React · 2026.04 – 2026</sub> | 🏆 세종대 컴퓨터공학과 학술제 대상 · App Store 출시 · [웹 서비스](https://passql.vercel.app/) |
-| **[트립게더](https://em-h20.github.io/projects/tripgether)** | SNS 게시물을 공유하면 장소 정보를 정리하는 AI 여행 가이드<br><sub>Flutter · 2025.09 – 2025.11</sub> | 세종대 창업캠프 대상 · 롯데 청년기업가대상 본선 |
-| **[Stocker](https://em-h20.github.io/projects/stocker)** | 주식투자를 배우는 핀테크 교육 앱 · 팀 돔황촤 코스피<br><sub>Flutter · 2025.05 – 2025.11</sub> | Seeds 팀 프로젝트 우수상 |
-| **[Block Drag](https://em-h20.github.io/projects/block-drag)** | 공간 감각을 활용하는 퍼즐 게임<br><sub>Flutter · Supabase · 2025.05 – 2025.07</sub> | Google Play · App Store 출시 |
-| **[RuleBook](https://em-h20.github.io/projects/rulebook)** | 출석·벌칙·벌금을 관리하는 앱<br><sub>Flutter · 2025.03 – 2025.06</sub> | Google Play · App Store 출시 |
-| **[완익세종](https://em-h20.github.io/projects/wanik-sejong)** | AI 기반 진로-교과목 로드맵 추천 서비스<br><sub>React · Next.js · 2025.12</sub> | SW-AI 해커톤 장려상 |
+| <img src="./assets/readme/icon/church.svg" width="24" height="24" align="center" alt=""> **[교회 홈페이지](https://em-h20.github.io/projects/church)** | 여러 교회가 함께 쓰는 홈페이지와 API 서버<br><sub>Next.js · Spring Boot · PostgreSQL · 2026.06 – 2026.11</sub> | 은샘교회·새누리교회 운영 중 |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/security-camera-dark.svg"><img src="./assets/readme/icon/security-camera-light.svg" width="24" height="24" align="center" alt=""></picture> **[Big-Brother](https://em-h20.github.io/projects/big-brother)** | 여러 CCTV의 위험을 찾아 말로 설명하는 관제 시스템<br><sub>React · Spring Boot · 2026.09 – 2026</sub> | 창의설계경진대회 대상 |
+| <img src="./assets/readme/icon/passql.svg" width="24" height="24" align="center" alt=""> **[passQL](https://em-h20.github.io/projects/passql)** | 보기 SQL을 실행해 보며 푸는 SQLD 학습 앱<br><sub>Flutter · React · 2026.04 – 2026</sub> | 컴퓨터공학과 학술제 대상 |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/confetti-dark.svg"><img src="./assets/readme/icon/confetti-light.svg" width="24" height="24" align="center" alt=""></picture> **[Party Passport](https://em-h20.github.io/projects/party-passport)** | 파티에서 만난 사람을 스탬프로 모으는 웹앱<br><sub>React · TypeScript · 2026.08</sub> | Hack the Beat 1위 |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/brain-dark.svg"><img src="./assets/readme/icon/brain-light.svg" width="24" height="24" align="center" alt=""></picture> **[Second Brain Template](https://em-h20.github.io/projects/second-brain-template)** | 회의·이슈·결정을 AI 에이전트가 쓸 지식으로 쌓는 템플릿<br><sub>AI 에이전트 · Markdown · 2026.07 – 2026</sub> | 오픈소스 공개 |
 
-프로젝트 이름을 누르면 상세 페이지로 이동합니다. 나머지 프로젝트와 전체 수상 내역은 **[웹사이트](https://em-h20.github.io/#projects)** 에서 볼 수 있어요.
+<details>
+<summary>나머지 5개 보기</summary>
 
----
-
-## ![DEVELOPER TOOLS](https://img.shields.io/badge/DEVELOPER%20TOOLS-555555?style=for-the-badge)
-
-| 프로젝트 | 소개 | 링크 |
+| 프로젝트 | 소개 | 성과 |
 | :--- | :--- | :--- |
-| **Second Brain Template** | 회의·문서·이슈·의사결정을 연결하는 AI 에이전트용 Markdown 지식 관리 템플릿 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/EM-H20/second-brain-template) |
+| <img src="./assets/readme/icon/tripgether.svg" width="24" height="24" align="center" alt=""> **[트립게더](https://em-h20.github.io/projects/tripgether)** | SNS 게시물을 공유하면 장소를 정리하는 AI 여행 가이드<br><sub>Flutter · 2025.09 – 2025.11</sub> | 세종대 창업캠프 대상 |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/chart-line-up-dark.svg"><img src="./assets/readme/icon/chart-line-up-light.svg" width="24" height="24" align="center" alt=""></picture> **[Stocker](https://em-h20.github.io/projects/stocker)** | 주식투자를 배우는 핀테크 교육 앱<br><sub>Flutter · 2025.05 – 2025.11</sub> | Seeds 팀 프로젝트 우수상 |
+| <img src="./assets/readme/icon/block-drag.svg" width="24" height="24" align="center" alt=""> **[Block Drag](https://em-h20.github.io/projects/block-drag)** | 공간 감각을 쓰는 퍼즐 게임<br><sub>Flutter · Supabase · 2025.05 – 2025.07</sub> | Google Play · App Store 출시 |
+| <img src="./assets/readme/icon/rulebook.svg" width="24" height="24" align="center" alt=""> **[RuleBook](https://em-h20.github.io/projects/rulebook)** | 출석·벌칙·벌금을 관리하는 앱<br><sub>Flutter · 2025.03 – 2025.06</sub> | Google Play · App Store 출시 |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/graduation-cap-dark.svg"><img src="./assets/readme/icon/graduation-cap-light.svg" width="24" height="24" align="center" alt=""></picture> **[완익세종](https://em-h20.github.io/projects/wanik-sejong)** | AI 기반 진로·교과목 로드맵 추천 서비스<br><sub>React · Next.js · 2025.12</sub> | SW-AI 해커톤 장려상 |
 
+</details>
 
----
+### 수상
 
-<a id="skills"></a>
+| 상 | 대회 | 프로젝트 |
+| :--- | :--- | :--- |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **1위** | Google I/O Extended: Hack the Beat | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/confetti-dark.svg"><img src="./assets/readme/icon/confetti-light.svg" width="24" height="24" align="center" alt=""></picture> [Party Passport](https://em-h20.github.io/projects/party-passport) |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 세종 창업 아이디어 리그 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 세종대 컴퓨터공학과 학술제 | <img src="./assets/readme/icon/passql.svg" width="24" height="24" align="center" alt=""> [passQL](https://em-h20.github.io/projects/passql) |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 창의설계경진대회 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/security-camera-dark.svg"><img src="./assets/readme/icon/security-camera-light.svg" width="24" height="24" align="center" alt=""></picture> [Big-Brother](https://em-h20.github.io/projects/big-brother) |
+| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수상** | 세종대 창업아이템 경진대회 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
+| <img src="./assets/readme/icon/bronze.svg" width="26" height="26" align="center" alt=""> **장려상** | 서울관광 프롬프톤 (461팀 중 6팀 수상) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/airplane-tilt-dark.svg"><img src="./assets/readme/icon/airplane-tilt-light.svg" width="24" height="24" align="center" alt=""></picture> [Re:Seoul](https://em-h20.github.io/projects/re-seoul) |
 
-## ![TECH STACK](https://img.shields.io/badge/TECH%20STACK-555555?style=for-the-badge)
+<details>
+<summary>나머지 8건 보기</summary>
+
+| 상 | 대회 | 프로젝트 |
+| :--- | :--- | :--- |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 세종대 창업캠프 | <img src="./assets/readme/icon/tripgether.svg" width="24" height="24" align="center" alt=""> [트립게더](https://em-h20.github.io/projects/tripgether) |
+| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수상** | 세종 U&amp;I 페스티벌 캡스톤디자인 경진대회 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/security-camera-dark.svg"><img src="./assets/readme/icon/security-camera-light.svg" width="24" height="24" align="center" alt=""></picture> [Big-Brother](https://em-h20.github.io/projects/big-brother) |
+| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수상** | 연합동아리 Seeds 팀 프로젝트 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/chart-line-up-dark.svg"><img src="./assets/readme/icon/chart-line-up-light.svg" width="24" height="24" align="center" alt=""></picture> [Stocker](https://em-h20.github.io/projects/stocker) |
+| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수 창업 아이템상** | 세종대 하반기 입주공모전 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
+| <img src="./assets/readme/icon/bronze.svg" width="26" height="26" align="center" alt=""> **특별상** | 아롬 데모데이 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
+| <img src="./assets/readme/icon/bronze.svg" width="26" height="26" align="center" alt=""> **장려상** | 세종대 SW-AI 해커톤 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/graduation-cap-dark.svg"><img src="./assets/readme/icon/graduation-cap-light.svg" width="24" height="24" align="center" alt=""></picture> [완익세종](https://em-h20.github.io/projects/wanik-sejong) |
+| **본선 진출** | 신격호 롯데 청년기업가대상 | <img src="./assets/readme/icon/tripgether.svg" width="24" height="24" align="center" alt=""> [트립게더](https://em-h20.github.io/projects/tripgether) |
+| **선정** | 세종대 창업 동아리 SSUP | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
+
+</details>
+
+### 기술 스택
 
 | 분야 | 기술 |
 | :--- | :--- |
-| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Riverpod](https://img.shields.io/badge/Riverpod-0553B1?style=flat-square) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) |
-| **Backend** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) |
-| **Data & Realtime** | ![Supabase](https://img.shields.io/badge/Supabase-238B62?style=flat-square&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD8B00?style=flat-square&logo=firebase&logoColor=white) ![WebSocket / STOMP](https://img.shields.io/badge/WebSocket%20%2F%20STOMP-333333?style=flat-square) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Fastlane](https://img.shields.io/badge/Fastlane-009C6A?style=flat-square&logo=fastlane&logoColor=white) |
+| **모바일** | <a href="https://flutter.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/flutter-dark.svg"><img src="./assets/readme/tech/flutter-light.svg" width="78" height="66" alt="Flutter"></picture></a> <a href="https://dart.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/dart-dark.svg"><img src="./assets/readme/tech/dart-light.svg" width="78" height="66" alt="Dart"></picture></a> <a href="https://www.swift.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/swift-dark.svg"><img src="./assets/readme/tech/swift-light.svg" width="78" height="66" alt="Swift"></picture></a> <a href="https://kotlinlang.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/kotlin-dark.svg"><img src="./assets/readme/tech/kotlin-light.svg" width="78" height="66" alt="Kotlin"></picture></a> <a href="https://developer.android.com/studio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/androidstudio-dark.svg"><img src="./assets/readme/tech/androidstudio-light.svg" width="78" height="66" alt="Android Studio"></picture></a> |
+| **프론트엔드** | <a href="https://react.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/react-dark.svg"><img src="./assets/readme/tech/react-light.svg" width="78" height="66" alt="React"></picture></a> <a href="https://nextjs.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/nextdotjs-dark.svg"><img src="./assets/readme/tech/nextdotjs-light.svg" width="78" height="66" alt="Next.js"></picture></a> <a href="https://www.typescriptlang.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/typescript-dark.svg"><img src="./assets/readme/tech/typescript-light.svg" width="78" height="66" alt="TypeScript"></picture></a> <a href="https://html.spec.whatwg.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/html5-dark.svg"><img src="./assets/readme/tech/html5-light.svg" width="78" height="66" alt="HTML"></picture></a> <a href="https://www.w3.org/Style/CSS/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/css-dark.svg"><img src="./assets/readme/tech/css-light.svg" width="78" height="66" alt="CSS"></picture></a> <a href="https://tailwindcss.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/tailwind-dark.svg"><img src="./assets/readme/tech/tailwind-light.svg" width="78" height="66" alt="Tailwind CSS"></picture></a> |
+| **백엔드** | <a href="https://spring.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/spring-dark.svg"><img src="./assets/readme/tech/spring-light.svg" width="78" height="66" alt="Spring"></picture></a> <a href="https://www.java.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/java-dark.svg"><img src="./assets/readme/tech/java-light.svg" width="78" height="66" alt="Java"></picture></a> <a href="https://www.python.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/python-dark.svg"><img src="./assets/readme/tech/python-light.svg" width="78" height="66" alt="Python"></picture></a> <a href="https://fastapi.tiangolo.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/fastapi-dark.svg"><img src="./assets/readme/tech/fastapi-light.svg" width="78" height="66" alt="FastAPI"></picture></a> |
+| **데이터·실시간** | <a href="https://www.postgresql.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/postgresql-dark.svg"><img src="./assets/readme/tech/postgresql-light.svg" width="78" height="66" alt="PostgreSQL"></picture></a> <a href="https://redis.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/redis-dark.svg"><img src="./assets/readme/tech/redis-light.svg" width="78" height="66" alt="Redis"></picture></a> <a href="https://supabase.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/supabase-dark.svg"><img src="./assets/readme/tech/supabase-light.svg" width="78" height="66" alt="Supabase"></picture></a> <a href="https://firebase.google.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/firebase-dark.svg"><img src="./assets/readme/tech/firebase-light.svg" width="78" height="66" alt="Firebase"></picture></a> <a href="https://websocket.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/ws-dark.svg"><img src="./assets/readme/tech/ws-light.svg" width="78" height="66" alt="WebSocket"></picture></a> |
+| **배포·운영** | <a href="https://www.docker.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/docker-dark.svg"><img src="./assets/readme/tech/docker-light.svg" width="78" height="66" alt="Docker"></picture></a> <a href="https://www.oracle.com/cloud/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/oracle-dark.svg"><img src="./assets/readme/tech/oracle-light.svg" width="78" height="66" alt="Oracle Cloud"></picture></a> <a href="https://vercel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/vercel-dark.svg"><img src="./assets/readme/tech/vercel-light.svg" width="78" height="66" alt="Vercel"></picture></a> <a href="https://git-scm.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/git-dark.svg"><img src="./assets/readme/tech/git-light.svg" width="78" height="66" alt="Git"></picture></a> <a href="https://github.com/features/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/githubactions-dark.svg"><img src="./assets/readme/tech/githubactions-light.svg" width="78" height="66" alt="Actions"></picture></a> <a href="https://fastlane.tools"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/tech/fastlane-dark.svg"><img src="./assets/readme/tech/fastlane-light.svg" width="78" height="66" alt="Fastlane"></picture></a> |
 
----
+### 활동
 
-## ![ACTIVITY](https://img.shields.io/badge/ACTIVITY-555555?style=for-the-badge)
-
-### Coding Activity · WakaTime · AI
+#### Coding Activity · WakaTime · AI
 
 <!--START_SECTION:elipair_waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C400%20hrs%2018%20mins-blue?style=flat)
@@ -184,7 +176,7 @@ Java                     7 repos             ⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 <!--END_SECTION:elipair_waka-->
 
 
-### GitHub Stats · 3D Contributions
+#### GitHub Stats · 3D Contributions
 
 ![3D contribution graph](./profile-3d-contrib/profile-south-season-animate.svg)
 
