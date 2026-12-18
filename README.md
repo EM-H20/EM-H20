@@ -25,12 +25,14 @@
 
 ### 프로젝트
 
+<a href="https://em-h20.github.io">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/readme/stack-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="./assets/readme/stack-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/stack-dark.svg">
-  <img src="./assets/readme/stack-light.svg" width="100%" alt="앱, 웹, 서버, AI 네 층이 공중으로 분해되고 각 층의 실제 화면이 재생되는 그림">
+  <img src="./assets/readme/stack-light.svg" width="100%" alt="앱, 웹, 서버, AI 네 층이 펼쳐져 한눈에 보이고, 접힌 뒤 포트폴리오 사이트 미리보기로 바뀌는 그림. 누르면 포트폴리오 사이트로 이동">
 </picture>
+</a>
 
 | 프로젝트 | 소개 | 성과 |
 | :--- | :--- | :--- |
