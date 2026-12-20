@@ -54,28 +54,28 @@
 
 ### 수상
 
-| 상 | 대회 | 프로젝트 |
-| :--- | :--- | :--- |
-| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **1위** | Google I/O Extended: Hack the Beat | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/confetti-dark.svg"><img src="./assets/readme/icon/confetti-light.svg" width="24" height="24" align="center" alt=""></picture> [Party Passport](https://em-h20.github.io/projects/party-passport) |
-| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 세종 창업 아이디어 리그 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
-| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 세종대 컴퓨터공학과 학술제 | <img src="./assets/readme/icon/passql.svg" width="24" height="24" align="center" alt=""> [passQL](https://em-h20.github.io/projects/passql) |
-| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 창의설계경진대회 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/security-camera-dark.svg"><img src="./assets/readme/icon/security-camera-light.svg" width="24" height="24" align="center" alt=""></picture> [Big-Brother](https://em-h20.github.io/projects/big-brother) |
-| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수상** | 세종대 창업아이템 경진대회 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
-| <img src="./assets/readme/icon/bronze.svg" width="26" height="26" align="center" alt=""> **장려상** | 서울관광 프롬프톤 (461팀 중 6팀 수상) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/airplane-tilt-dark.svg"><img src="./assets/readme/icon/airplane-tilt-light.svg" width="24" height="24" align="center" alt=""></picture> [Re:Seoul](https://em-h20.github.io/projects/re-seoul) |
+| 상 | 대회 | 프로젝트 | 연도 |
+| :--- | :--- | :--- | :--- |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **1위** | Google I/O Extended: Hack the Beat | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/confetti-dark.svg"><img src="./assets/readme/icon/confetti-light.svg" width="24" height="24" align="center" alt=""></picture> [Party Passport](https://em-h20.github.io/projects/party-passport) | 2026 |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 세종 창업 아이디어 리그 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) | 2026 |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 세종대 컴퓨터공학과 학술제 | <img src="./assets/readme/icon/passql.svg" width="24" height="24" align="center" alt=""> [passQL](https://em-h20.github.io/projects/passql) | 2026 |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 창의설계경진대회 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/security-camera-dark.svg"><img src="./assets/readme/icon/security-camera-light.svg" width="24" height="24" align="center" alt=""></picture> [Big-Brother](https://em-h20.github.io/projects/big-brother) | 2026 |
+| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수상** | 세종대 창업아이템 경진대회 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) | 2026 |
+| <img src="./assets/readme/icon/bronze.svg" width="26" height="26" align="center" alt=""> **장려상** | 서울관광 프롬프톤 (461팀 중 6팀 수상) | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/airplane-tilt-dark.svg"><img src="./assets/readme/icon/airplane-tilt-light.svg" width="24" height="24" align="center" alt=""></picture> [Re:Seoul](https://em-h20.github.io/projects/re-seoul) | 2026 |
 
 <details>
 <summary>나머지 8건 보기</summary>
 
-| 상 | 대회 | 프로젝트 |
-| :--- | :--- | :--- |
-| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 세종대 창업캠프 | <img src="./assets/readme/icon/tripgether.svg" width="24" height="24" align="center" alt=""> [트립게더](https://em-h20.github.io/projects/tripgether) |
-| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수상** | 세종 U&amp;I 페스티벌 캡스톤디자인 경진대회 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/security-camera-dark.svg"><img src="./assets/readme/icon/security-camera-light.svg" width="24" height="24" align="center" alt=""></picture> [Big-Brother](https://em-h20.github.io/projects/big-brother) |
-| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수상** | 연합동아리 Seeds 팀 프로젝트 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/chart-line-up-dark.svg"><img src="./assets/readme/icon/chart-line-up-light.svg" width="24" height="24" align="center" alt=""></picture> [Stocker](https://em-h20.github.io/projects/stocker) |
-| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수 창업 아이템상** | 세종대 하반기 입주공모전 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
-| <img src="./assets/readme/icon/bronze.svg" width="26" height="26" align="center" alt=""> **특별상** | 아롬 데모데이 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
-| <img src="./assets/readme/icon/bronze.svg" width="26" height="26" align="center" alt=""> **장려상** | 세종대 SW-AI 해커톤 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/graduation-cap-dark.svg"><img src="./assets/readme/icon/graduation-cap-light.svg" width="24" height="24" align="center" alt=""></picture> [완익세종](https://em-h20.github.io/projects/wanik-sejong) |
-| **본선 진출** | 신격호 롯데 청년기업가대상 | <img src="./assets/readme/icon/tripgether.svg" width="24" height="24" align="center" alt=""> [트립게더](https://em-h20.github.io/projects/tripgether) |
-| **선정** | 세종대 창업 동아리 SSUP | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) |
+| 상 | 대회 | 프로젝트 | 연도 |
+| :--- | :--- | :--- | :--- |
+| <img src="./assets/readme/icon/gold.svg" width="26" height="26" align="center" alt=""> **대상** | 세종대 창업캠프 | <img src="./assets/readme/icon/tripgether.svg" width="24" height="24" align="center" alt=""> [트립게더](https://em-h20.github.io/projects/tripgether) | 2025 |
+| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수상** | 세종 U&amp;I 페스티벌 캡스톤디자인 경진대회 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/security-camera-dark.svg"><img src="./assets/readme/icon/security-camera-light.svg" width="24" height="24" align="center" alt=""></picture> [Big-Brother](https://em-h20.github.io/projects/big-brother) | 2026 |
+| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수상** | 연합동아리 Seeds 팀 프로젝트 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/chart-line-up-dark.svg"><img src="./assets/readme/icon/chart-line-up-light.svg" width="24" height="24" align="center" alt=""></picture> [Stocker](https://em-h20.github.io/projects/stocker) | 2025 |
+| <img src="./assets/readme/icon/silver.svg" width="26" height="26" align="center" alt=""> **우수 창업 아이템상** | 세종대 하반기 입주공모전 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) | 2026 |
+| <img src="./assets/readme/icon/bronze.svg" width="26" height="26" align="center" alt=""> **특별상** | 아롬 데모데이 | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) | 2026 |
+| <img src="./assets/readme/icon/bronze.svg" width="26" height="26" align="center" alt=""> **장려상** | 세종대 SW-AI 해커톤 | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icon/graduation-cap-dark.svg"><img src="./assets/readme/icon/graduation-cap-light.svg" width="24" height="24" align="center" alt=""></picture> [완익세종](https://em-h20.github.io/projects/wanik-sejong) | 2025 |
+| **본선 진출** | 신격호 롯데 청년기업가대상 | <img src="./assets/readme/icon/tripgether.svg" width="24" height="24" align="center" alt=""> [트립게더](https://em-h20.github.io/projects/tripgether) | 2025 |
+| **선정** | 세종대 창업 동아리 SSUP | <img src="./assets/readme/icon/cops-and-robbers.svg" width="24" height="24" align="center" alt=""> [경찰과도둑](https://em-h20.github.io/projects/cops-and-robbers) | 2026 |
 
 </details>
 
